@@ -10,16 +10,11 @@ A **React** project that consumes the **PokéAPI v2** to display an interactive 
 - [Features](#features)
 - [Technologies](#technologies)
 - [Installation](#installation)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Contributing](#contributing)
-- [License](#license)
 
 ---
 
 ## Demo
-
-![Pokédex Screenshot](link-to-your-screenshot.png)
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/0241cedc-194f-4fbc-9cbb-f8c3e65ce5c1" />
 
 ---
 
