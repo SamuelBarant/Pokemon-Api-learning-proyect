@@ -1,0 +1,25 @@
+.pokemonCard{
+    background: #2d1c1c;
+    width: fit-content;
+    padding: 20px;
+    border: 2px solid #413232FF;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+.pokemonImg{
+    height: 200px;
+}
+
+.pokemonId{
+    color: red;
+    margin-top: 15px;
+}
+
+.pokemonName{
+    color: white;
+    text-transform: capitalize;
+    margin-top: -20px;
+    margin-bottom: 0;
+    font-size: 2em;
+}
